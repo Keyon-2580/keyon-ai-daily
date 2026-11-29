@@ -1,0 +1,137 @@
+{
+  "date": "2026-11-29",
+  "insight": {
+    "author": "auto",
+    "html": "<p>2026-11-29 · RSS 自动聚合稿。等待 Claude 后续生成洞见。</p>"
+  },
+  "hot": [
+    {
+      "title": "Linger – Open-source, local, personal agent",
+      "summary": "Article URL: https://github.com/simplexai-labs/linger\nComments URL: https://news.ycombinator.com/item?id=50685203\nPoints: 2\n# Comments: 0",
+      "url": "https://github.com/simplexai-labs/linger",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+      "summary": "Article URL: https://github.com/webbrain-one/webbrain\nComments URL: https://news.ycombinator.com/item?id=50684551\nPoints: 24\n# Comments: 13",
+      "url": "https://github.com/webbrain-one/webbrain",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Show HN: Compunity – Local LLM with Monitoring",
+      "summary": "Hi HN, I used local llm for me and clients, but monitoring was not so good. \nThats why i built compunity for us.Its super early, but i thought - why not building it based on your feedback.\nLet me know what you need i will build it in 24h.Masih Minawal\n\nComments URL: https://news.ycombinator.com/ite",
+      "url": "https://compunity.ai/",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Show HN: Agent HR Report – your coding agents file a complaint about you",
+      "summary": "Article URL: https://github.com/loayabdalslam/HR-AGENT\nComments URL: https://news.ycombinator.com/item?id=50683444\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/loayabdalslam/HR-AGENT",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    }
+  ],
+  "keyon": [
+    {
+      "topic": "Agent 自进化",
+      "color": "emerald",
+      "items": []
+    },
+    {
+      "topic": "A2A 协议",
+      "color": "violet",
+      "items": []
+    },
+    {
+      "topic": "Agentic 架构",
+      "color": "amber",
+      "items": []
+    },
+    {
+      "topic": "Harness 工程",
+      "color": "rose",
+      "items": []
+    }
+  ],
+  "oss": [
+    {
+      "title": "Linger – Open-source, local, personal agent",
+      "summary": "Article URL: https://github.com/simplexai-labs/linger\nComments URL: https://news.ycombinator.com/item?id=50685203\nPoints: 2\n# Comments: 0",
+      "url": "https://github.com/simplexai-labs/linger",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+      "summary": "Article URL: https://github.com/webbrain-one/webbrain\nComments URL: https://news.ycombinator.com/item?id=50684551\nPoints: 24\n# Comments: 13",
+      "url": "https://github.com/webbrain-one/webbrain",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Show HN: Compunity – Local LLM with Monitoring",
+      "summary": "Hi HN, I used local llm for me and clients, but monitoring was not so good. \nThats why i built compunity for us.Its super early, but i thought - why not building it based on your feedback.\nLet me know what you need i will build it in 24h.Masih Minawal\n\nComments URL: https://news.ycombinator.com/ite",
+      "url": "https://compunity.ai/",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Show HN: Agent HR Report – your coding agents file a complaint about you",
+      "summary": "Article URL: https://github.com/loayabdalslam/HR-AGENT\nComments URL: https://news.ycombinator.com/item?id=50683444\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/loayabdalslam/HR-AGENT",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "MatchBit: A matchmaking API for your AI agent",
+      "summary": "Article URL: https://www.matchbit.ai/\nComments URL: https://news.ycombinator.com/item?id=50683089\nPoints: 1\n# Comments: 0",
+      "url": "https://www.matchbit.ai/",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "Knuth pauses bug bounty because of too many LLM submissions",
+      "summary": "Article URL: https://www-cs-faculty.stanford.edu/%7Eknuth/moratorium.html\nComments URL: https://news.ycombinator.com/item?id=50683063\nPoints: 3\n# Comments: 4",
+      "url": "https://www-cs-faculty.stanford.edu/%7Eknuth/moratorium.html",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "Show HN: We audited 32 open-source apps; 26 pay for LLM tokens they don't need",
+      "summary": "Hi HN. We build LM Warden, a self-hosted LLM gateway, so we spend our days looking at what apps actually send to model APIs.We see same mistakes popping up over and over again; everywhere in github projects with thousands of stars and in small vibecoded apps.We classified them and wrote down as rul",
+      "url": "https://lmwarden.com/leanprompt/audits/",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "Show HN: Preflight CLI – a localscanner for AI coding agent skills",
+      "summary": "https://deepwissen.com/articles/why-i-built-preflight/\n\nComments URL: https://news.ycombinator.com/item?id=50682134\nPoints: 3\n# Comments: 0",
+      "url": "https://deepwissen.com/articles/why-i-built-preflight/",
+      "source": "hnrss.org",
+      "tags": []
+    }
+  ],
+  "voices": [],
+  "industry": [],
+  "research": [],
+  "china": []
+}
