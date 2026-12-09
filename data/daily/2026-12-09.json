@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-09",
+  "insight": {
+    "author": "auto",
+    "html": "<p>2026-12-09 · RSS 自动聚合稿。等待 Claude 后续生成洞见。</p>"
+  },
+  "hot": [
+    {
+      "title": "Unhobbling agent harnesses – Common anti-patterns to avoid",
+      "summary": "Article URL: https://claude.dev/blog/unhobbling-agent-harnesses/\nComments URL: https://news.ycombinator.com/item?id=50821686\nPoints: 1\n# Comments: 0",
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Show HN: I reduced my LLM API bills by 18%",
+      "summary": "Article URL: https://contextwaise.com\nComments URL: https://news.ycombinator.com/item?id=50821277\nPoints: 2\n# Comments: 0",
+      "url": "https://contextwaise.com",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Ask HN: Do people still approve each agent action or enable auto by default?",
+      "summary": "Comments URL: https://news.ycombinator.com/item?id=50821254\nPoints: 1\n# Comments: 0",
+      "url": "https://news.ycombinator.com/item?id=50821254",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Build vs. buy the web data layer for your AI agent",
+      "summary": "Article URL: https://blog.apify.com/build-vs-buy-web-scraping/\nComments URL: https://news.ycombinator.com/item?id=50821148\nPoints: 1\n# Comments: 0",
+      "url": "https://blog.apify.com/build-vs-buy-web-scraping/",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "summary": "arXiv:2612.11759v1 Announce Type: new \nAbstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language metrics fail to assess clinical safety, a",
+      "url": "https://arxiv.org/abs/2612.11759",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+      "summary": "arXiv:2612.11765v1 Announce Type: new \nAbstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols. The stud",
+      "url": "https://arxiv.org/abs/2612.11765",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+      "summary": "arXiv:2612.11766v1 Announce Type: new \nAbstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: defects must be linked to component information, severity, engineering knowledge, and operational r",
+      "url": "https://arxiv.org/abs/2612.11766",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+      "summary": "arXiv:2612.11771v1 Announce Type: new \nAbstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infers the design semantics from the RTL code and decomposes this proof gap into auxiliary pro",
+      "url": "https://arxiv.org/abs/2612.11771",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    }
+  ],
+  "keyon": [
+    {
+      "topic": "Agent 自进化",
+      "color": "emerald",
+      "items": [
+        {
+          "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+          "comment": "（自动归类，待人工 review）",
+          "source": "export.arxiv.org",
+          "url": "https://arxiv.org/abs/2612.11856"
+        }
+      ]
+    },
+    {
+      "topic": "A2A 协议",
+      "color": "violet",
+      "items": [
+        {
+          "title": "Witnessing Discrepant Multi-Agent Behavior in Wargaming Simulations",
+          "comment": "（自动归类，待人工 review）",
+          "source": "export.arxiv.org",
+          "url": "https://arxiv.org/abs/2612.12278"
+        },
+        {
+          "title": "Distributed Local Guidance for High-Performance MAPF",
+          "comment": "（自动归类，待人工 review）",
+          "source": "export.arxiv.org",
+          "url": "https://arxiv.org/abs/2612.12689"
+        },
+        {
+          "title": "Encode Alone, Compose Together: Private Depth and the Composition Gap in Latent Multi-Agent Communication",
+          "comment": "（自动归类，待人工 review）",
+          "source": "export.arxiv.org",
+          "url": "https://arxiv.org/abs/2612.13022"
+        },
+        {
+          "title": "OpenCDA-MARL: A Unified Benchmarking Framework for Cooperative Autonomous Intersection Management with Multi-Agent Reinforcement Learning",
+          "comment": "（自动归类，待人工 review）",
+          "source": "export.arxiv.org",
+          "url": "https://arxiv.org/abs/2612.11749"
+        }
+      ]
+    },
+    {
+      "topic": "Agentic 架构",
+      "color": "amber",
+      "items": [
+        {
+          "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+          "comment": "（自动归类，待人工 review）",
+          "source": "export.arxiv.org",
+          "url": "https://arxiv.org/abs/2612.11826"
+        },
+        {
+          "title": "VideoFS: Agentic Long-Form Video Understanding via File-System Workspaces",
+          "comment": "（自动归类，待人工 review）",
+          "source": "export.arxiv.org",
+          "url": "https://arxiv.org/abs/2612.12509"
+        }
+      ]
+    },
+    {
+      "topic": "Harness 工程",
+      "color": "rose",
+      "items": [
+        {
+          "title": "Unhobbling agent harnesses – Common anti-patterns to avoid",
+          "comment": "（自动归类，待人工 review）",
+          "source": "hnrss.org",
+          "url": "https://claude.dev/blog/unhobbling-agent-harnesses/"
+        },
+        {
+          "title": "Evaluating the Effect of Agent Harnesses on Safety",
+          "comment": "（自动归类，待人工 review）",
+          "source": "hnrss.org",
+          "url": "https://arxiv.org/abs/2612.09954"
+        },
+        {
+          "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+          "comment": "（自动归类，待人工 review）",
+          "source": "export.arxiv.org",
+          "url": "https://arxiv.org/abs/2612.11759"
+        },
+        {
+          "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+          "comment": "（自动归类，待人工 review）",
+          "source": "export.arxiv.org",
+          "url": "https://arxiv.org/abs/2612.11765"
+        }
+      ]
+    }
+  ],
+  "oss": [
+    {
+      "title": "Unhobbling agent harnesses – Common anti-patterns to avoid",
+      "summary": "Article URL: https://claude.dev/blog/unhobbling-agent-harnesses/\nComments URL: https://news.ycombinator.com/item?id=50821686\nPoints: 1\n# Comments: 0",
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Show HN: I reduced my LLM API bills by 18%",
+      "summary": "Article URL: https://contextwaise.com\nComments URL: https://news.ycombinator.com/item?id=50821277\nPoints: 2\n# Comments: 0",
+      "url": "https://contextwaise.com",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Ask HN: Do people still approve each agent action or enable auto by default?",
+      "summary": "Comments URL: https://news.ycombinator.com/item?id=50821254\nPoints: 1\n# Comments: 0",
+      "url": "https://news.ycombinator.com/item?id=50821254",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Build vs. buy the web data layer for your AI agent",
+      "summary": "Article URL: https://blog.apify.com/build-vs-buy-web-scraping/\nComments URL: https://news.ycombinator.com/item?id=50821148\nPoints: 1\n# Comments: 0",
+      "url": "https://blog.apify.com/build-vs-buy-web-scraping/",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "AI Coding Terminals vs. Agent Workspaces",
+      "summary": "Article URL: https://rex.mindmeld360.com/blog/ai-coding-terminals-vs-agent-workspaces\nComments URL: https://news.ycombinator.com/item?id=50821052\nPoints: 1\n# Comments: 0",
+      "url": "https://rex.mindmeld360.com/blog/ai-coding-terminals-vs-agent-workspaces",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "Qwen3 30B-A3B LLM inference in one ClickHouse SELECT",
+      "summary": "Article URL: http://knoguchi.github.io/2026/12/06/i-asked-clickhouse-for-the-capital-of-japan/\nComments URL: https://news.ycombinator.com/item?id=50820996\nPoints: 3\n# Comments: 0",
+      "url": "http://knoguchi.github.io/2026/12/06/i-asked-clickhouse-for-the-capital-of-japan/",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "Evaluating the Effect of Agent Harnesses on Safety",
+      "summary": "Article URL: https://arxiv.org/abs/2612.09954\nComments URL: https://news.ycombinator.com/item?id=50820528\nPoints: 2\n# Comments: 1",
+      "url": "https://arxiv.org/abs/2612.09954",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "TideSand: Performance-Accurate Sandbox Multiplexing for LLM Agents",
+      "summary": "Article URL: https://arxiv.org/abs/2611.31118\nComments URL: https://news.ycombinator.com/item?id=50820479\nPoints: 1\n# Comments: 0",
+      "url": "https://arxiv.org/abs/2611.31118",
+      "source": "hnrss.org",
+      "tags": []
+    }
+  ],
+  "voices": [],
+  "industry": [],
+  "research": [
+    {
+      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "summary": "arXiv:2612.11759v1 Announce Type: new \nAbstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language metrics fail to assess clinical safety, a",
+      "url": "https://arxiv.org/abs/2612.11759",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+      "summary": "arXiv:2612.11765v1 Announce Type: new \nAbstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols. The stud",
+      "url": "https://arxiv.org/abs/2612.11765",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+      "summary": "arXiv:2612.11766v1 Announce Type: new \nAbstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: defects must be linked to component information, severity, engineering knowledge, and operational r",
+      "url": "https://arxiv.org/abs/2612.11766",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+      "summary": "arXiv:2612.11771v1 Announce Type: new \nAbstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infers the design semantics from the RTL code and decomposes this proof gap into auxiliary pro",
+      "url": "https://arxiv.org/abs/2612.11771",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+      "summary": "arXiv:2612.11820v1 Announce Type: new \nAbstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revision, or escalate the action to a secondary model. Is it possible for a risk-sensitive reinforcement learning based model t",
+      "url": "https://arxiv.org/abs/2612.11820",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+      "summary": "arXiv:2612.11826v1 Announce Type: new \nAbstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or test-time compute achieves deterministic",
+      "url": "https://arxiv.org/abs/2612.11826",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+      "summary": "arXiv:2612.11856v1 Announce Type: new \nAbstract: Self-improving agent architectures modify their own prompts, search policies, or source code to raise task performance across iterations. Without an immutable statistical and structural boundary, multi-generation self-modification degrades through seq",
+      "url": "https://arxiv.org/abs/2612.11856",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+      "summary": "arXiv:2612.11870v1 Announce Type: new \nAbstract: Generalist language models are increasingly proposed as controllers for embodied agents, but their ability to pilot unmanned aerial vehicles (UAVs) on long-horizon, partially observed missions remains unclear. We introduce AeroLab, a frozen, latency-a",
+      "url": "https://arxiv.org/abs/2612.11870",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "Witnessing Discrepant Multi-Agent Behavior in Wargaming Simulations",
+      "summary": "arXiv:2612.12278v1 Announce Type: new \nAbstract: In multi-agent settings such as wargaming, movement can provide clues about the hidden policies and tactical roles guiding a group's behavior. The challenge is to tell whether differences among the observed trajectories signal distinct behaviors or si",
+      "url": "https://arxiv.org/abs/2612.12278",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "Distributed Local Guidance for High-Performance MAPF",
+      "summary": "arXiv:2612.12689v1 Announce Type: new \nAbstract: In both one-shot and lifelong multi-agent pathfinding (MAPF), leading methods for finding highly efficient solutions in densely populated environments include configuration-based algorithms derived from PIBT and enhanced with congestion-mitigation gui",
+      "url": "https://arxiv.org/abs/2612.12689",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "Learning to Cooperate with Emergent Reputation and Consequence Reasoning",
+      "summary": "arXiv:2612.12999v1 Announce Type: new \nAbstract: Indirect reciprocity provides a theoretical foundation for cooperation, wherein individuals build reputations that shape future interactions. Recent work combines reinforcement learning with reputation systems to study cooperation dynamics, but assume",
+      "url": "https://arxiv.org/abs/2612.12999",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "Encode Alone, Compose Together: Private Depth and the Composition Gap in Latent Multi-Agent Communication",
+      "summary": "arXiv:2612.13022v1 Announce Type: new \nAbstract: When language-model agents encode documents independently, a reader can retrieve every fact it needs and still combine those facts incorrectly. We study this failure by varying how many layers three workers compute on their own before a reader process",
+      "url": "https://arxiv.org/abs/2612.13022",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents",
+      "summary": "arXiv:2612.11744v1 Announce Type: cross \nAbstract: Agents built on large language models (LLMs) handle almost every intermediate step by generating text, even when the step only requires a choice among a few options, such as which tool to call, whether the evidence suffices, or whether a drafted act",
+      "url": "https://arxiv.org/abs/2612.11744",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "OpenCDA-MARL: A Unified Benchmarking Framework for Cooperative Autonomous Intersection Management with Multi-Agent Reinforcement Learning",
+      "summary": "arXiv:2612.11749v1 Announce Type: cross \nAbstract: Single-vehicle autonomy remains constrained by perception errors and uncoordinated maneuvers, resulting in avoidable collisions and throughput losses at intersections. Cooperative Driving Automation (CDA) offers substantial gains, yet fragmented too",
+      "url": "https://arxiv.org/abs/2612.11749",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "Right Tool, Wrong Task: Stopping Malicious Agent Skills Before They Act",
+      "summary": "arXiv:2612.11838v1 Announce Type: cross \nAbstract: Third-party agent skills bundle natural-language instructions with executable code, dependencies, tool declarations, and access to persistent state. Large-scale measurement has shown that malicious skills already exist in public registries and that",
+      "url": "https://arxiv.org/abs/2612.11838",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "VideoFS: Agentic Long-Form Video Understanding via File-System Workspaces",
+      "summary": "arXiv:2612.12509v1 Announce Type: cross \nAbstract: Long-form video understanding remains challenging for multimodal large language models. Videos often exceed practical context windows, while question-relevant evidence is sparse, temporally dispersed, and may depend on fine-grained visual details. W",
+      "url": "https://arxiv.org/abs/2612.12509",
+      "source": "export.arxiv.org",
+      "tags": []
+    }
+  ],
+  "china": []
+}
