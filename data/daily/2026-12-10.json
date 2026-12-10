@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-10",
+  "insight": {
+    "author": "auto",
+    "html": "<p>2026-12-10 · RSS 自动聚合稿。等待 Claude 后续生成洞见。</p>"
+  },
+  "hot": [
+    {
+      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+      "summary": "arXiv:2612.13797v1 Announce Type: new \nAbstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Mois",
+      "url": "https://arxiv.org/abs/2612.13797",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+      "summary": "arXiv:2612.13798v1 Announce Type: new \nAbstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a researcher's understanding of a research article, and study one part by computatio",
+      "url": "https://arxiv.org/abs/2612.13798",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
+      "summary": "arXiv:2612.13814v1 Announce Type: new \nAbstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is the synthetic data when we spend more on compute? To win on a dataset, a techniq",
+      "url": "https://arxiv.org/abs/2612.13814",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+      "summary": "arXiv:2612.13878v1 Announce Type: new \nAbstract: Older GPUs remain in workstations and compute clusters, yet modern inference software increasingly targets newer hardware, leaving these devices with limited support or poor performance on emerging workloads. We present Myla, a runtime that repurposes",
+      "url": "https://arxiv.org/abs/2612.13878",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    }
+  ],
+  "keyon": [
+    {
+      "topic": "Agent 自进化",
+      "color": "emerald",
+      "items": []
+    },
+    {
+      "topic": "A2A 协议",
+      "color": "violet",
+      "items": [
+        {
+          "title": "Towards Losless Abstraction for Strategic Abilities in Hierarchical Models",
+          "comment": "（自动归类，待人工 review）",
+          "source": "export.arxiv.org",
+          "url": "https://arxiv.org/abs/2612.14436"
+        },
+        {
+          "title": "From Trajectories to Skills: Temporal Skill Reuse for Efficient Exploration in Cooperative MARL",
+          "comment": "（自动归类，待人工 review）",
+          "source": "export.arxiv.org",
+          "url": "https://arxiv.org/abs/2612.14873"
+        },
+        {
+          "title": "ACES: Adaptive Cooperative Coevolution via Search Decomposition for Multi-Agent Reinforcement Learning",
+          "comment": "（自动归类，待人工 review）",
+          "source": "export.arxiv.org",
+          "url": "https://arxiv.org/abs/2612.14874"
+        },
+        {
+          "title": "Balanced Population Evolution for Coordinated Teamplay in Multi-Agent Robot Soccer",
+          "comment": "（自动归类，待人工 review）",
+          "source": "export.arxiv.org",
+          "url": "https://arxiv.org/abs/2612.14348"
+        },
+        {
+          "title": "Adaptive Sensing for Cooperative Multi-Agent Reinforcement Learning",
+          "comment": "（自动归类，待人工 review）",
+          "source": "export.arxiv.org",
+          "url": "https://arxiv.org/abs/2612.14359"
+        }
+      ]
+    },
+    {
+      "topic": "Agentic 架构",
+      "color": "amber",
+      "items": []
+    },
+    {
+      "topic": "Harness 工程",
+      "color": "rose",
+      "items": [
+        {
+          "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+          "comment": "（自动归类，待人工 review）",
+          "source": "export.arxiv.org",
+          "url": "https://arxiv.org/abs/2612.13797"
+        },
+        {
+          "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
+          "comment": "（自动归类，待人工 review）",
+          "source": "export.arxiv.org",
+          "url": "https://arxiv.org/abs/2612.13814"
+        }
+      ]
+    }
+  ],
+  "oss": [],
+  "voices": [],
+  "industry": [],
+  "research": [
+    {
+      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+      "summary": "arXiv:2612.13797v1 Announce Type: new \nAbstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Mois",
+      "url": "https://arxiv.org/abs/2612.13797",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+      "summary": "arXiv:2612.13798v1 Announce Type: new \nAbstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a researcher's understanding of a research article, and study one part by computatio",
+      "url": "https://arxiv.org/abs/2612.13798",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
+      "summary": "arXiv:2612.13814v1 Announce Type: new \nAbstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is the synthetic data when we spend more on compute? To win on a dataset, a techniq",
+      "url": "https://arxiv.org/abs/2612.13814",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+      "summary": "arXiv:2612.13878v1 Announce Type: new \nAbstract: Older GPUs remain in workstations and compute clusters, yet modern inference software increasingly targets newer hardware, leaving these devices with limited support or poor performance on emerging workloads. We present Myla, a runtime that repurposes",
+      "url": "https://arxiv.org/abs/2612.13878",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+      "summary": "arXiv:2612.13894v1 Announce Type: new \nAbstract: As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping. While future models may reliably catch bugs that currently require human ove",
+      "url": "https://arxiv.org/abs/2612.13894",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+      "summary": "arXiv:2612.13901v1 Announce Type: new \nAbstract: Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses. Edge computing is a solution, yet existing methods (model compression, distributed partitioned LLM inference) often compromise either response qual",
+      "url": "https://arxiv.org/abs/2612.13901",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+      "summary": "arXiv:2612.13924v1 Announce Type: new \nAbstract: When a vulnerability in open-source software is fixed, the fix is committed in public before anyone announces it. Until the advisory appears, the fix is visible to everyone and flagged to no one. This is the patchless window: attackers can read the co",
+      "url": "https://arxiv.org/abs/2612.13924",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "DTLPAC: Arithmetic Circuit for Scalable Decision-Theoretic Logic Programming",
+      "summary": "arXiv:2612.13959v1 Announce Type: new \nAbstract: Decision-theoretic logic programs (DTLPs) provide a declarative framework for knowledge representation and decision-making under uncertainty. They combine the first-order, relational representation of logic programs with the probability, decision, and",
+      "url": "https://arxiv.org/abs/2612.13959",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "Towards Losless Abstraction for Strategic Abilities in Hierarchical Models",
+      "summary": "arXiv:2612.14436v1 Announce Type: new \nAbstract: Model checking for multi-agent systems using Alternating-time Temporal Logic (ATL) often suffers from state-space explosion, even when using structured models like HCGMs. To reduce the size of the state space, in this report we propose a lossless abst",
+      "url": "https://arxiv.org/abs/2612.14436",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "From Trajectories to Skills: Temporal Skill Reuse for Efficient Exploration in Cooperative MARL",
+      "summary": "arXiv:2612.14873v1 Announce Type: new \nAbstract: Effective coordination in cooperative multi-agent reinforcement learning (MARL) often depends on temporally extended behaviors, yet conventional exploration operates at single-step joint actions and fails to explicitly reuse valuable multi-step sequen",
+      "url": "https://arxiv.org/abs/2612.14873",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "ACES: Adaptive Cooperative Coevolution via Search Decomposition for Multi-Agent Reinforcement Learning",
+      "summary": "arXiv:2612.14874v1 Announce Type: new \nAbstract: Integrating multi-agent reinforcement learning (MARL) with evolutionary algorithms (EAs) offers a promising approach to cooperative policy optimization. However, existing methods maintain a fixed full-team search scope throughout training, failing to",
+      "url": "https://arxiv.org/abs/2612.14874",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "Distributed Runtime Monitoring with Aggregate Computing on Mobile Devices",
+      "summary": "arXiv:2612.13714v1 Announce Type: cross \nAbstract: Wearable devices give new opportunities to monitor the safety of human behaviour in critical situations. Strategies used for monitoring device swarms can be naturally ported to human monitoring, by running the monitors on wearable devices connected",
+      "url": "https://arxiv.org/abs/2612.13714",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests",
+      "summary": "arXiv:2612.14080v1 Announce Type: cross \nAbstract: AI agents act under a declaration: a task, a mandate, or an objective announced to another agent. Prompt injection, a compromised tool or a misaligned model can make an agent pursue something else while every individual action remains permitted. We",
+      "url": "https://arxiv.org/abs/2612.14080",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "Preserving Task Principles in Recursive Self-Play",
+      "summary": "arXiv:2612.14114v1 Announce Type: cross \nAbstract: Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for contin",
+      "url": "https://arxiv.org/abs/2612.14114",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "Balanced Population Evolution for Coordinated Teamplay in Multi-Agent Robot Soccer",
+      "summary": "arXiv:2612.14348v1 Announce Type: cross \nAbstract: Multi-agent robot soccer is a challenging mixed cooperative-competitive game, combining long-horizon decision making, complex physical interactions, and complex coordination strategies. Such a setting exhibits substantial non-transitivity, making po",
+      "url": "https://arxiv.org/abs/2612.14348",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "Adaptive Sensing for Cooperative Multi-Agent Reinforcement Learning",
+      "summary": "arXiv:2612.14359v1 Announce Type: cross \nAbstract: In many reinforcement learning settings, observations are treated as fixed inputs provided by the environment. However, embodied agents can often control how they acquire information, requiring them to determine both how to act and what to observe.",
+      "url": "https://arxiv.org/abs/2612.14359",
+      "source": "export.arxiv.org",
+      "tags": []
+    }
+  ],
+  "china": []
+}
