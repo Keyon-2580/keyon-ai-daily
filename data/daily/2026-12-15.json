@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-15",
+  "insight": {
+    "author": "auto",
+    "html": "<p>2026-12-15 · RSS 自动聚合稿。等待 Claude 后续生成洞见。</p>"
+  },
+  "hot": [
+    {
+      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+      "summary": "arXiv:2612.19048v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accur",
+      "url": "https://arxiv.org/abs/2612.19048",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "The Last Mile of Model Safety: Targeted Model Repair",
+      "summary": "arXiv:2612.19057v1 Announce Type: new \nAbstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement. It then needs to correct the failed behavior without reopenin",
+      "url": "https://arxiv.org/abs/2612.19057",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+      "summary": "arXiv:2612.19067v1 Announce Type: new \nAbstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is inherently shared, cloud management agents must coordinate with other participants whose actions can",
+      "url": "https://arxiv.org/abs/2612.19067",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+      "summary": "arXiv:2612.19157v1 Announce Type: new \nAbstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A resolved turbulent flow can admit many plausible fine-scale realizations, making their generation partic",
+      "url": "https://arxiv.org/abs/2612.19157",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    }
+  ],
+  "keyon": [
+    {
+      "topic": "Agent 自进化",
+      "color": "emerald",
+      "items": []
+    },
+    {
+      "topic": "A2A 协议",
+      "color": "violet",
+      "items": []
+    },
+    {
+      "topic": "Agentic 架构",
+      "color": "amber",
+      "items": []
+    },
+    {
+      "topic": "Harness 工程",
+      "color": "rose",
+      "items": [
+        {
+          "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+          "comment": "（自动归类，待人工 review）",
+          "source": "export.arxiv.org",
+          "url": "https://arxiv.org/abs/2612.19048"
+        },
+        {
+          "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+          "comment": "（自动归类，待人工 review）",
+          "source": "export.arxiv.org",
+          "url": "https://arxiv.org/abs/2612.19215"
+        },
+        {
+          "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+          "comment": "（自动归类，待人工 review）",
+          "source": "export.arxiv.org",
+          "url": "https://arxiv.org/abs/2612.19234"
+        }
+      ]
+    }
+  ],
+  "oss": [],
+  "voices": [],
+  "industry": [],
+  "research": [
+    {
+      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+      "summary": "arXiv:2612.19048v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accur",
+      "url": "https://arxiv.org/abs/2612.19048",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "The Last Mile of Model Safety: Targeted Model Repair",
+      "summary": "arXiv:2612.19057v1 Announce Type: new \nAbstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement. It then needs to correct the failed behavior without reopenin",
+      "url": "https://arxiv.org/abs/2612.19057",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+      "summary": "arXiv:2612.19067v1 Announce Type: new \nAbstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is inherently shared, cloud management agents must coordinate with other participants whose actions can",
+      "url": "https://arxiv.org/abs/2612.19067",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+      "summary": "arXiv:2612.19157v1 Announce Type: new \nAbstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A resolved turbulent flow can admit many plausible fine-scale realizations, making their generation partic",
+      "url": "https://arxiv.org/abs/2612.19157",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+      "summary": "arXiv:2612.19200v1 Announce Type: new \nAbstract: Production AI agents fail regularly on multi-step tasks, yet most agent frameworks discard failure information after logging an error. We propose the Reflect-Abstract-Integrate (RAI) architecture for parameter-free agent self-evolution from production",
+      "url": "https://arxiv.org/abs/2612.19200",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+      "summary": "arXiv:2612.19215v1 Announce Type: new \nAbstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and executi",
+      "url": "https://arxiv.org/abs/2612.19215",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+      "summary": "arXiv:2612.19228v1 Announce Type: new \nAbstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model is p",
+      "url": "https://arxiv.org/abs/2612.19228",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+      "summary": "arXiv:2612.19234v1 Announce Type: new \nAbstract: Multimodal large language models (MLLMs) are increasingly deployed as empathetic agents in companionship and psychological support. However, generating warm and supportive responses does not necessarily imply an accurate understanding of how a person",
+      "url": "https://arxiv.org/abs/2612.19234",
+      "source": "export.arxiv.org",
+      "tags": []
+    }
+  ],
+  "china": []
+}
