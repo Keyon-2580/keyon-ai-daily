@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-16",
+  "insight": {
+    "author": "auto",
+    "html": "<p>2026-12-16 · RSS 自动聚合稿。等待 Claude 后续生成洞见。</p>"
+  },
+  "hot": [
+    {
+      "title": "Hyperset, a coding agent with runtime vision and automatic verification",
+      "summary": "Article URL: https://hypersetai.com\nComments URL: https://news.ycombinator.com/item?id=50917969\nPoints: 1\n# Comments: 0",
+      "url": "https://hypersetai.com",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Show HN: Loopwise – predict if looping an LLM's layers pays off before training",
+      "summary": "Article URL: https://github.com/demartinogiuseppe/loopwise\nComments URL: https://news.ycombinator.com/item?id=50917837\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/demartinogiuseppe/loopwise",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
+      "summary": "Article URL: https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder\nComments URL: https://news.ycombinator.com/item?id=50917523\nPoints: 3\n# Comments: 0",
+      "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "One character can reverse an agent leaderboard",
+      "summary": "Article URL: https://www.drjoshcsimmons.com/writing/one-character-can-reverse-an-agent-leaderboard\nComments URL: https://news.ycombinator.com/item?id=50917295\nPoints: 1\n# Comments: 0",
+      "url": "https://www.drjoshcsimmons.com/writing/one-character-can-reverse-an-agent-leaderboard",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "summary": "arXiv:2612.22966v1 Announce Type: new \nAbstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engin",
+      "url": "https://arxiv.org/abs/2612.22966",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+      "summary": "arXiv:2612.22969v1 Announce Type: new \nAbstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not repl",
+      "url": "https://arxiv.org/abs/2612.22969",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+      "summary": "arXiv:2612.22981v1 Announce Type: new \nAbstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting",
+      "url": "https://arxiv.org/abs/2612.22981",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+      "summary": "arXiv:2612.22994v1 Announce Type: new \nAbstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These approaches typically use a large language model (LLM) to translate the problem expressed in natural la",
+      "url": "https://arxiv.org/abs/2612.22994",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    }
+  ],
+  "keyon": [
+    {
+      "topic": "Agent 自进化",
+      "color": "emerald",
+      "items": [
+        {
+          "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+          "comment": "（自动归类，待人工 review）",
+          "source": "export.arxiv.org",
+          "url": "https://arxiv.org/abs/2612.22969"
+        }
+      ]
+    },
+    {
+      "topic": "A2A 协议",
+      "color": "violet",
+      "items": [
+        {
+          "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+          "comment": "（自动归类，待人工 review）",
+          "source": "export.arxiv.org",
+          "url": "https://arxiv.org/abs/2612.22966"
+        }
+      ]
+    },
+    {
+      "topic": "Agentic 架构",
+      "color": "amber",
+      "items": []
+    },
+    {
+      "topic": "Harness 工程",
+      "color": "rose",
+      "items": [
+        {
+          "title": "Mash – Multi Agent Super Harness",
+          "comment": "（自动归类，待人工 review）",
+          "source": "hnrss.org",
+          "url": "https://github.com/diffen/mash-harness"
+        },
+        {
+          "title": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
+          "comment": "（自动归类，待人工 review）",
+          "source": "export.arxiv.org",
+          "url": "https://arxiv.org/abs/2612.23020"
+        }
+      ]
+    }
+  ],
+  "oss": [
+    {
+      "title": "Hyperset, a coding agent with runtime vision and automatic verification",
+      "summary": "Article URL: https://hypersetai.com\nComments URL: https://news.ycombinator.com/item?id=50917969\nPoints: 1\n# Comments: 0",
+      "url": "https://hypersetai.com",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Show HN: Loopwise – predict if looping an LLM's layers pays off before training",
+      "summary": "Article URL: https://github.com/demartinogiuseppe/loopwise\nComments URL: https://news.ycombinator.com/item?id=50917837\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/demartinogiuseppe/loopwise",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
+      "summary": "Article URL: https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder\nComments URL: https://news.ycombinator.com/item?id=50917523\nPoints: 3\n# Comments: 0",
+      "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "One character can reverse an agent leaderboard",
+      "summary": "Article URL: https://www.drjoshcsimmons.com/writing/one-character-can-reverse-an-agent-leaderboard\nComments URL: https://news.ycombinator.com/item?id=50917295\nPoints: 1\n# Comments: 0",
+      "url": "https://www.drjoshcsimmons.com/writing/one-character-can-reverse-an-agent-leaderboard",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "summary": "Article URL: https://twitter.com/ArtificialAnlys/status/2133008110524805444\nComments URL: https://news.ycombinator.com/item?id=50916885\nPoints: 50\n# Comments: 13",
+      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "The Superpowers plugin is probably making your AI coding agent worse",
+      "summary": "Article URL: https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/\nComments URL: https://news.ycombinator.com/item?id=50915073\nPoints: 5\n# Comments: 0",
+      "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+      "summary": "Article URL: https://github.com/yazinsai/localgpt\nComments URL: https://news.ycombinator.com/item?id=50914919\nPoints: 22\n# Comments: 7",
+      "url": "https://github.com/yazinsai/localgpt",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "Mash – Multi Agent Super Harness",
+      "summary": "Article URL: https://github.com/diffen/mash-harness\nComments URL: https://news.ycombinator.com/item?id=50913093\nPoints: 2\n# Comments: 0",
+      "url": "https://github.com/diffen/mash-harness",
+      "source": "hnrss.org",
+      "tags": []
+    }
+  ],
+  "voices": [],
+  "industry": [
+    {
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "summary": "Article URL: https://jo3-l.dev/posts/chonky-sdk/\nComments URL: https://news.ycombinator.com/item?id=50906767\nPoints: 229\n# Comments: 119",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "source": "hnrss.org",
+      "tags": []
+    }
+  ],
+  "research": [
+    {
+      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "summary": "arXiv:2612.22966v1 Announce Type: new \nAbstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engin",
+      "url": "https://arxiv.org/abs/2612.22966",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+      "summary": "arXiv:2612.22969v1 Announce Type: new \nAbstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not repl",
+      "url": "https://arxiv.org/abs/2612.22969",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+      "summary": "arXiv:2612.22981v1 Announce Type: new \nAbstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting",
+      "url": "https://arxiv.org/abs/2612.22981",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+      "summary": "arXiv:2612.22994v1 Announce Type: new \nAbstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These approaches typically use a large language model (LLM) to translate the problem expressed in natural la",
+      "url": "https://arxiv.org/abs/2612.22994",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
+      "summary": "arXiv:2612.22997v1 Announce Type: new \nAbstract: A prevailing hypothesis in chain-of-thought (CoT) monitorability, the ability of a monitor to determine whether a model is taking an undesirable action, is that models are more monitorable when working on difficult tasks. Simply increasing task diffic",
+      "url": "https://arxiv.org/abs/2612.22997",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
+      "summary": "arXiv:2612.23011v1 Announce Type: new \nAbstract: An AI score alone is not a contract. The buyer and seller must also agree on which events count, what proof is needed, when the result is final, and what it costs to check. We set out an Industrial Verification Protocol that fixes the event universe b",
+      "url": "https://arxiv.org/abs/2612.23011",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
+      "summary": "arXiv:2612.23020v1 Announce Type: new \nAbstract: Much of numerical optimization research develops and evaluates individual algorithms or solver components within fixed problem settings. As a result, continued advances in numerical optimization have steadily expanded the toolbox of potential solver m",
+      "url": "https://arxiv.org/abs/2612.23020",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
+      "summary": "arXiv:2612.23041v1 Announce Type: new \nAbstract: Many medical decisions are naturally bounded: selecting among diagnostic alternatives, answering structured clinical questions, or choosing among predefined findings does not require generating arbitrary text. Yet modern vision-language models (VLMs)",
+      "url": "https://arxiv.org/abs/2612.23041",
+      "source": "export.arxiv.org",
+      "tags": []
+    }
+  ],
+  "china": []
+}
