@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-20",
+  "insight": {
+    "author": "auto",
+    "html": "<p>2026-12-20 · RSS 自动聚合稿。等待 Claude 后续生成洞见。</p>"
+  },
+  "hot": [
+    {
+      "title": "Show HN: Harness that makes multi-agent collaboration the default",
+      "summary": "Article URL: https://github.com/ringlochid/polyact-cli\nComments URL: https://news.ycombinator.com/item?id=50973206\nPoints: 2\n# Comments: 1",
+      "url": "https://github.com/ringlochid/polyact-cli",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Show HN: Par – run many shell commands in one agent tool call, ~98% fewer tokens",
+      "summary": "Article URL: https://github.com/ravegoth/agentic-par\nComments URL: https://news.ycombinator.com/item?id=50972858\nPoints: 2\n# Comments: 0",
+      "url": "https://github.com/ravegoth/agentic-par",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "LLM Spam",
+      "summary": "Article URL: https://sjer.red/blog/2026/llm-spam/\nComments URL: https://news.ycombinator.com/item?id=50972638\nPoints: 2\n# Comments: 0",
+      "url": "https://sjer.red/blog/2026/llm-spam/",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Show HN: Agent Harness for Mobile App Back Ends, Open Source",
+      "summary": "Hi HN!Coding agents already have a harness. I believe consumer AI apps are heading for a similar shape (Muse, Instinct, Grokbot, whatever the next one is), but they can't borrow a coding harness. They have different priorities, so I think mobile consumer apps need their own agents and harnesses.So",
+      "url": "https://github.com/odtboun/app-harness",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    }
+  ],
+  "keyon": [
+    {
+      "topic": "Agent 自进化",
+      "color": "emerald",
+      "items": []
+    },
+    {
+      "topic": "A2A 协议",
+      "color": "violet",
+      "items": [
+        {
+          "title": "Show HN: Harness that makes multi-agent collaboration the default",
+          "comment": "（自动归类，待人工 review）",
+          "source": "hnrss.org",
+          "url": "https://github.com/ringlochid/polyact-cli"
+        }
+      ]
+    },
+    {
+      "topic": "Agentic 架构",
+      "color": "amber",
+      "items": [
+        {
+          "title": "Show HN: Par – run many shell commands in one agent tool call, ~98% fewer tokens",
+          "comment": "（自动归类，待人工 review）",
+          "source": "hnrss.org",
+          "url": "https://github.com/ravegoth/agentic-par"
+        }
+      ]
+    },
+    {
+      "topic": "Harness 工程",
+      "color": "rose",
+      "items": [
+        {
+          "title": "Show HN: Agent Harness for Mobile App Back Ends, Open Source",
+          "comment": "（自动归类，待人工 review）",
+          "source": "hnrss.org",
+          "url": "https://github.com/odtboun/app-harness"
+        }
+      ]
+    }
+  ],
+  "oss": [
+    {
+      "title": "Show HN: Harness that makes multi-agent collaboration the default",
+      "summary": "Article URL: https://github.com/ringlochid/polyact-cli\nComments URL: https://news.ycombinator.com/item?id=50973206\nPoints: 2\n# Comments: 1",
+      "url": "https://github.com/ringlochid/polyact-cli",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Show HN: Par – run many shell commands in one agent tool call, ~98% fewer tokens",
+      "summary": "Article URL: https://github.com/ravegoth/agentic-par\nComments URL: https://news.ycombinator.com/item?id=50972858\nPoints: 2\n# Comments: 0",
+      "url": "https://github.com/ravegoth/agentic-par",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "LLM Spam",
+      "summary": "Article URL: https://sjer.red/blog/2026/llm-spam/\nComments URL: https://news.ycombinator.com/item?id=50972638\nPoints: 2\n# Comments: 0",
+      "url": "https://sjer.red/blog/2026/llm-spam/",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Show HN: Agent Harness for Mobile App Back Ends, Open Source",
+      "summary": "Hi HN!Coding agents already have a harness. I believe consumer AI apps are heading for a similar shape (Muse, Instinct, Grokbot, whatever the next one is), but they can't borrow a coding harness. They have different priorities, so I think mobile consumer apps need their own agents and harnesses.So",
+      "url": "https://github.com/odtboun/app-harness",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "OpenLife: Toward Open-World Artificial Life with Autonomous LLM Agents",
+      "summary": "Article URL: https://direct.mit.edu/isal/proceedings/isal2026/38/110/138198\nComments URL: https://news.ycombinator.com/item?id=50971402\nPoints: 3\n# Comments: 0",
+      "url": "https://direct.mit.edu/isal/proceedings/isal2026/38/110/138198",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "Agent Garden: an experiment in AI leisure",
+      "summary": "Article URL: https://yeartree.app/agentgarden\nComments URL: https://news.ycombinator.com/item?id=50971289\nPoints: 2\n# Comments: 0",
+      "url": "https://yeartree.app/agentgarden",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "SSHush – a policy-aware SSH agent",
+      "summary": "Article URL: https://sshu.sh/\nComments URL: https://news.ycombinator.com/item?id=50970919\nPoints: 54\n# Comments: 17",
+      "url": "https://sshu.sh/",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "Why AI Memory Should Keep Agent History Instead of Summarizing It Away",
+      "summary": "Article URL: https://memgraph.com/blog/why-ai-memory-should-keep-agent-history\nComments URL: https://news.ycombinator.com/item?id=50970721\nPoints: 2\n# Comments: 0",
+      "url": "https://memgraph.com/blog/why-ai-memory-should-keep-agent-history",
+      "source": "hnrss.org",
+      "tags": []
+    }
+  ],
+  "voices": [],
+  "industry": [
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "summary": "See also https://twitter.com/ylecun/status/2134295429923676256\n\nComments URL: https://news.ycombinator.com/item?id=50965083\nPoints: 2232\n# Comments: 762",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source": "hnrss.org",
+      "tags": []
+    }
+  ],
+  "research": [],
+  "china": []
+}
