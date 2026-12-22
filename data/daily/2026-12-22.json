@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-22",
+  "insight": {
+    "author": "auto",
+    "html": "<p>2026-12-22 · RSS 自动聚合稿。等待 Claude 后续生成洞见。</p>"
+  },
+  "hot": [
+    {
+      "title": "How Muse Network Creates Secure Agent-to-Agent Communication",
+      "summary": "Article URL: https://muse.ai/blog/how-we-built-muse-network\nComments URL: https://news.ycombinator.com/item?id=51002358\nPoints: 1\n# Comments: 0",
+      "url": "https://muse.ai/blog/how-we-built-muse-network",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "A guard that stops an LLM agent from overwriting newer state with a stale read",
+      "summary": "Article URL: https://github.com/th00masml/agent-reliability-guards\nComments URL: https://news.ycombinator.com/item?id=51001810\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/th00masml/agent-reliability-guards",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Show HN: Ursa Agent – a free task scheduler for Windows",
+      "summary": "I built Ursa Agent, a free (not open source) task scheduler for Windows. It performs basic task automation functions, while providing extra features to make these kinds of automations less of a hassle.I've managed automated tasks on Windows via Windows Task Scheduler for decades.  It's fine for a c",
+      "url": "https://confound-it.com/ursa",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Cline: Open-source AI coding agent for VS Code",
+      "summary": "Article URL: https://github.com/cline/cline\nComments URL: https://news.ycombinator.com/item?id=51000902\nPoints: 2\n# Comments: 0",
+      "url": "https://github.com/cline/cline",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    }
+  ],
+  "keyon": [
+    {
+      "topic": "Agent 自进化",
+      "color": "emerald",
+      "items": []
+    },
+    {
+      "topic": "A2A 协议",
+      "color": "violet",
+      "items": [
+        {
+          "title": "How Muse Network Creates Secure Agent-to-Agent Communication",
+          "comment": "（自动归类，待人工 review）",
+          "source": "hnrss.org",
+          "url": "https://muse.ai/blog/how-we-built-muse-network"
+        }
+      ]
+    },
+    {
+      "topic": "Agentic 架构",
+      "color": "amber",
+      "items": []
+    },
+    {
+      "topic": "Harness 工程",
+      "color": "rose",
+      "items": []
+    }
+  ],
+  "oss": [
+    {
+      "title": "How Muse Network Creates Secure Agent-to-Agent Communication",
+      "summary": "Article URL: https://muse.ai/blog/how-we-built-muse-network\nComments URL: https://news.ycombinator.com/item?id=51002358\nPoints: 1\n# Comments: 0",
+      "url": "https://muse.ai/blog/how-we-built-muse-network",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "A guard that stops an LLM agent from overwriting newer state with a stale read",
+      "summary": "Article URL: https://github.com/th00masml/agent-reliability-guards\nComments URL: https://news.ycombinator.com/item?id=51001810\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/th00masml/agent-reliability-guards",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Show HN: Ursa Agent – a free task scheduler for Windows",
+      "summary": "I built Ursa Agent, a free (not open source) task scheduler for Windows. It performs basic task automation functions, while providing extra features to make these kinds of automations less of a hassle.I've managed automated tasks on Windows via Windows Task Scheduler for decades.  It's fine for a c",
+      "url": "https://confound-it.com/ursa",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Cline: Open-source AI coding agent for VS Code",
+      "summary": "Article URL: https://github.com/cline/cline\nComments URL: https://news.ycombinator.com/item?id=51000902\nPoints: 2\n# Comments: 0",
+      "url": "https://github.com/cline/cline",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "ATC: Coding agent with statically tracked Scala 3 capabilities",
+      "summary": "Article URL: https://lampepfl.github.io/atc/\nComments URL: https://news.ycombinator.com/item?id=50999272\nPoints: 2\n# Comments: 0",
+      "url": "https://lampepfl.github.io/atc/",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "A 79-line zero-allocation C hysteresis gate to stop agent retry storms",
+      "summary": "Article URL: https://github.com/gaillard111/mttv-flp-core\nComments URL: https://news.ycombinator.com/item?id=50998952\nPoints: 2\n# Comments: 0",
+      "url": "https://github.com/gaillard111/mttv-flp-core",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "We Need an Agent Account Standard",
+      "summary": "Article URL: https://meelou.xyz/writings/agent-identity\nComments URL: https://news.ycombinator.com/item?id=50998311\nPoints: 2\n# Comments: 0",
+      "url": "https://meelou.xyz/writings/agent-identity",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "Show HN: Agent-Minecraft, CLI to control Minecraft",
+      "summary": "Recently, I was using AI to build a Minecraft minigame for me and my friends to play. My agent couldn't easily test its own work though, so whenever a bug only showed up in-game, or it needed to preview how something looked, it deferred to me.I knew this was already a solved problem in other agenti",
+      "url": "https://github.com/n1ckoates/agent-minecraft",
+      "source": "hnrss.org",
+      "tags": []
+    }
+  ],
+  "voices": [],
+  "industry": [
+    {
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "summary": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914\"Opus 5.6's safeguards stopped the response above\"\n\nComments URL: https://news.ycombinator.com/item?id=51000903\nPoints: 274\n# Comments: 47",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "summary": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/\nComments URL: https://news.ycombinator.com/item?id=51000839\nPoints: 459\n# Comments: 181",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "summary": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/\nComments URL: https://news.ycombinator.com/item?id=50999634\nPoints: 334\n# Comments: 55",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "GNM – Google's new open-source 3D digital human head engine",
+      "summary": "Article URL: https://google.github.io/GNM/\nComments URL: https://news.ycombinator.com/item?id=50997015\nPoints: 125\n# Comments: 19",
+      "url": "https://google.github.io/GNM/",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "Google Antigravity on Android and iOS",
+      "summary": "Article URL: https://antigravity.google/blog/antigravity-mobile/\nComments URL: https://news.ycombinator.com/item?id=50994007\nPoints: 457\n# Comments: 150",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "source": "hnrss.org",
+      "tags": []
+    }
+  ],
+  "research": [],
+  "china": []
+}
