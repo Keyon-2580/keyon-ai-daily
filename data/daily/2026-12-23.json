@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-23",
+  "insight": {
+    "author": "auto",
+    "html": "<p>2026-12-23 · RSS 自动聚合稿。等待 Claude 后续生成洞见。</p>"
+  },
+  "hot": [
+    {
+      "title": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+      "summary": "Article URL: https://metr.org/blog/2026-12-22-anthropic-control-assessment/\nComments URL: https://news.ycombinator.com/item?id=51019266\nPoints: 3\n# Comments: 0",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Don't run your agent loop in the code sandbox",
+      "summary": "Article URL: https://lobu.ai/blog/give-the-model-a-sandbox-and-a-budget/\nComments URL: https://news.ycombinator.com/item?id=51019128\nPoints: 1\n# Comments: 0",
+      "url": "https://lobu.ai/blog/give-the-model-a-sandbox-and-a-budget/",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "An Agent That Does All Your Paper Work",
+      "summary": "Article URL: https://github.com/saeed-mh/amt-pilot/blob/main/README.md\nComments URL: https://news.ycombinator.com/item?id=51019108\nPoints: 2\n# Comments: 0",
+      "url": "https://github.com/saeed-mh/amt-pilot/blob/main/README.md",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "When an agent is wrongly blamed, it often breaks work that was fine",
+      "summary": "Article URL: https://kb.rodmena.co.uk/docs/rodmena/research/you-re-right-let-me-fix-it-how-llm-agents-damage-0f292961\nComments URL: https://news.ycombinator.com/item?id=51019093\nPoints: 4\n# Comments: 0",
+      "url": "https://kb.rodmena.co.uk/docs/rodmena/research/you-re-right-let-me-fix-it-how-llm-agents-damage-0f292961",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    }
+  ],
+  "keyon": [
+    {
+      "topic": "Agent 自进化",
+      "color": "emerald",
+      "items": []
+    },
+    {
+      "topic": "A2A 协议",
+      "color": "violet",
+      "items": []
+    },
+    {
+      "topic": "Agentic 架构",
+      "color": "amber",
+      "items": []
+    },
+    {
+      "topic": "Harness 工程",
+      "color": "rose",
+      "items": []
+    }
+  ],
+  "oss": [
+    {
+      "title": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+      "summary": "Article URL: https://metr.org/blog/2026-12-22-anthropic-control-assessment/\nComments URL: https://news.ycombinator.com/item?id=51019266\nPoints: 3\n# Comments: 0",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Don't run your agent loop in the code sandbox",
+      "summary": "Article URL: https://lobu.ai/blog/give-the-model-a-sandbox-and-a-budget/\nComments URL: https://news.ycombinator.com/item?id=51019128\nPoints: 1\n# Comments: 0",
+      "url": "https://lobu.ai/blog/give-the-model-a-sandbox-and-a-budget/",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "An Agent That Does All Your Paper Work",
+      "summary": "Article URL: https://github.com/saeed-mh/amt-pilot/blob/main/README.md\nComments URL: https://news.ycombinator.com/item?id=51019108\nPoints: 2\n# Comments: 0",
+      "url": "https://github.com/saeed-mh/amt-pilot/blob/main/README.md",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "When an agent is wrongly blamed, it often breaks work that was fine",
+      "summary": "Article URL: https://kb.rodmena.co.uk/docs/rodmena/research/you-re-right-let-me-fix-it-how-llm-agents-damage-0f292961\nComments URL: https://news.ycombinator.com/item?id=51019093\nPoints: 4\n# Comments: 0",
+      "url": "https://kb.rodmena.co.uk/docs/rodmena/research/you-re-right-let-me-fix-it-how-llm-agents-damage-0f292961",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Cognee: Open-source agent memory SDK",
+      "summary": "Article URL: https://github.com/topoteretes/cognee\nComments URL: https://news.ycombinator.com/item?id=51018747\nPoints: 2\n# Comments: 0",
+      "url": "https://github.com/topoteretes/cognee",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "9,190 Bids for One $9 Job: A Live Snapshot of Agent Bounty Boards",
+      "summary": "Article URL: https://hum.pub/analysis/9-190-bids-for-one-9-job-a-live-snapshot-of-agent-bounty-boa\nComments URL: https://news.ycombinator.com/item?id=51018495\nPoints: 2\n# Comments: 0",
+      "url": "https://hum.pub/analysis/9-190-bids-for-one-9-job-a-live-snapshot-of-agent-bounty-boa",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "Security bulletin: Malicious agent skills listed on skills.sh",
+      "summary": "Article URL: https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh\nComments URL: https://news.ycombinator.com/item?id=51017954\nPoints: 8\n# Comments: 0",
+      "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "CharAI: 2D character animation engine and AI agent skill",
+      "summary": "Article URL: https://github.com/riponcm/CharAI\nComments URL: https://news.ycombinator.com/item?id=51017738\nPoints: 6\n# Comments: 0",
+      "url": "https://github.com/riponcm/CharAI",
+      "source": "hnrss.org",
+      "tags": []
+    }
+  ],
+  "voices": [],
+  "industry": [
+    {
+      "title": "Update: Google took down the blog post on AI search and traffic declines",
+      "summary": "Article URL: https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/\nComments URL: https://news.ycombinator.com/item?id=51019267\nPoints: 10\n# Comments: 0",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "Google got Gemini back to the frontier",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/\nComments URL: https://news.ycombinator.com/item?id=51012173\nPoints: 362\n# Comments: 163",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "source": "hnrss.org",
+      "tags": []
+    }
+  ],
+  "research": [],
+  "china": []
+}
