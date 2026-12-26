@@ -1,0 +1,293 @@
+{
+  "date": "2026-12-26",
+  "insight": {
+    "author": "auto",
+    "html": "<p>2026-12-26 · RSS 自动聚合稿。等待 Claude 后续生成洞见。</p>"
+  },
+  "hot": [
+    {
+      "title": "Show HN: Airgap – Let your agent run anything, just not on your machine",
+      "summary": "Article URL: https://github.com/dhruvil-codes/airgap\nComments URL: https://news.ycombinator.com/item?id=51058025\nPoints: 3\n# Comments: 0",
+      "url": "https://github.com/dhruvil-codes/airgap",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "What does an AI agent save when the page says 1.570,04?",
+      "summary": "Article URL: https://robertvindgardos.com/research/lost-in-locale\nComments URL: https://news.ycombinator.com/item?id=51057675\nPoints: 1\n# Comments: 0",
+      "url": "https://robertvindgardos.com/research/lost-in-locale",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Vrakhir – open-source AI-agent-first Yoast alternative written in Blood",
+      "summary": "Article URL: https://github.com/sergiotapia/vrakhir\nComments URL: https://news.ycombinator.com/item?id=51057616\nPoints: 2\n# Comments: 0",
+      "url": "https://github.com/sergiotapia/vrakhir",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "The architecture of a persistent agent like Claude Duet, Dots or Muse",
+      "summary": "Article URL: https://melboucierayane.com/courses/persistent-agents\nComments URL: https://news.ycombinator.com/item?id=51057049\nPoints: 1\n# Comments: 0",
+      "url": "https://melboucierayane.com/courses/persistent-agents",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "summary": "arXiv:2612.39780v1 Announce Type: new \nAbstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contr",
+      "url": "https://arxiv.org/abs/2612.39780",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Safe Automated Research",
+      "summary": "arXiv:2612.39815v1 Announce Type: new \nAbstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creatin",
+      "url": "https://arxiv.org/abs/2612.39815",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Design and Analysis of Nano Medical Foundation Models",
+      "summary": "arXiv:2612.39824v1 Announce Type: new \nAbstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyp",
+      "url": "https://arxiv.org/abs/2612.39824",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+      "summary": "arXiv:2612.39826v1 Announce Type: new \nAbstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change. This letter develops dependency-aware incremental maintenance (DAIM)",
+      "url": "https://arxiv.org/abs/2612.39826",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    }
+  ],
+  "keyon": [
+    {
+      "topic": "Agent 自进化",
+      "color": "emerald",
+      "items": []
+    },
+    {
+      "topic": "A2A 协议",
+      "color": "violet",
+      "items": [
+        {
+          "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+          "comment": "（自动归类，待人工 review）",
+          "source": "hnrss.org",
+          "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/"
+        }
+      ]
+    },
+    {
+      "topic": "Agentic 架构",
+      "color": "amber",
+      "items": [
+        {
+          "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+          "comment": "（自动归类，待人工 review）",
+          "source": "export.arxiv.org",
+          "url": "https://arxiv.org/abs/2612.39837"
+        }
+      ]
+    },
+    {
+      "topic": "Harness 工程",
+      "color": "rose",
+      "items": [
+        {
+          "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+          "comment": "（自动归类，待人工 review）",
+          "source": "export.arxiv.org",
+          "url": "https://arxiv.org/abs/2612.39836"
+        },
+        {
+          "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
+          "comment": "（自动归类，待人工 review）",
+          "source": "export.arxiv.org",
+          "url": "https://arxiv.org/abs/2612.39857"
+        },
+        {
+          "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+          "comment": "（自动归类，待人工 review）",
+          "source": "hnrss.org",
+          "url": "https://news.ycombinator.com/item?id=51050528"
+        }
+      ]
+    }
+  ],
+  "oss": [
+    {
+      "title": "Show HN: Airgap – Let your agent run anything, just not on your machine",
+      "summary": "Article URL: https://github.com/dhruvil-codes/airgap\nComments URL: https://news.ycombinator.com/item?id=51058025\nPoints: 3\n# Comments: 0",
+      "url": "https://github.com/dhruvil-codes/airgap",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "What does an AI agent save when the page says 1.570,04?",
+      "summary": "Article URL: https://robertvindgardos.com/research/lost-in-locale\nComments URL: https://news.ycombinator.com/item?id=51057675\nPoints: 1\n# Comments: 0",
+      "url": "https://robertvindgardos.com/research/lost-in-locale",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Vrakhir – open-source AI-agent-first Yoast alternative written in Blood",
+      "summary": "Article URL: https://github.com/sergiotapia/vrakhir\nComments URL: https://news.ycombinator.com/item?id=51057616\nPoints: 2\n# Comments: 0",
+      "url": "https://github.com/sergiotapia/vrakhir",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "The architecture of a persistent agent like Claude Duet, Dots or Muse",
+      "summary": "Article URL: https://melboucierayane.com/courses/persistent-agents\nComments URL: https://news.ycombinator.com/item?id=51057049\nPoints: 1\n# Comments: 0",
+      "url": "https://melboucierayane.com/courses/persistent-agents",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Ask HN: Where does your tech stack fall short in LLM-driven development?",
+      "summary": "I've begun to see many programming languages and frameworks making the case for why they're particularly well suited to the AI era. For example:https://rubyonrails.org/ai\nhttps://developers.googleblog.com/why-go-is-an-ideal-language-for-ai-assisted-software-engineering/These discussions tend to foc",
+      "url": "https://news.ycombinator.com/item?id=51056995",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "Bash is the only tool a coding agent needs",
+      "summary": "Article URL: https://ytimesy.com/blog/bash-only\nComments URL: https://news.ycombinator.com/item?id=51055600\nPoints: 93\n# Comments: 90",
+      "url": "https://ytimesy.com/blog/bash-only",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "Show HN: Software-factory, a Claude agent line where code decides what is done",
+      "summary": "Article URL: https://github.com/itguruhaseeb/software-factory\nComments URL: https://news.ycombinator.com/item?id=51053628\nPoints: 3\n# Comments: 0",
+      "url": "https://github.com/itguruhaseeb/software-factory",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "I stopped reading code: from VS Code to agent apps – Conjoined Triangles",
+      "summary": "Article URL: https://thisisfatih.com/posts/i-stopped-reading-code-vs-code-to-agent-apps\nComments URL: https://news.ycombinator.com/item?id=51053083\nPoints: 1\n# Comments: 0",
+      "url": "https://thisisfatih.com/posts/i-stopped-reading-code-vs-code-to-agent-apps",
+      "source": "hnrss.org",
+      "tags": []
+    }
+  ],
+  "voices": [],
+  "industry": [
+    {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758\nComments URL: https://news.ycombinator.com/item?id=51053188\nPoints: 316\n# Comments: 194",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "summary": "Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/\nComments URL: https://news.ycombinator.com/item?id=51051727\nPoints: 65\n# Comments: 4",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "summary": "Just read through Anthropic’s privacy policyhttps://www.anthropic.com/legal/privacySection 10 says about my inputs and outputs:\nTo improve the Services and conduct research (excluding model training)Section 2 says:\n...to train and improve Anthropic AI models, unless you opt out through your account",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "source": "hnrss.org",
+      "tags": []
+    }
+  ],
+  "research": [
+    {
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "summary": "arXiv:2612.39780v1 Announce Type: new \nAbstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contr",
+      "url": "https://arxiv.org/abs/2612.39780",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Safe Automated Research",
+      "summary": "arXiv:2612.39815v1 Announce Type: new \nAbstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creatin",
+      "url": "https://arxiv.org/abs/2612.39815",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Design and Analysis of Nano Medical Foundation Models",
+      "summary": "arXiv:2612.39824v1 Announce Type: new \nAbstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyp",
+      "url": "https://arxiv.org/abs/2612.39824",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+      "summary": "arXiv:2612.39826v1 Announce Type: new \nAbstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change. This letter develops dependency-aware incremental maintenance (DAIM)",
+      "url": "https://arxiv.org/abs/2612.39826",
+      "source": "export.arxiv.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+      "summary": "arXiv:2612.39836v1 Announce Type: new \nAbstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask whet",
+      "url": "https://arxiv.org/abs/2612.39836",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+      "summary": "arXiv:2612.39837v1 Announce Type: new \nAbstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can de",
+      "url": "https://arxiv.org/abs/2612.39837",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+      "summary": "arXiv:2612.39856v1 Announce Type: new \nAbstract: Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual. BV-SALA is an open-core SDK and gateway integrating established optimization mechanisms with usage accounting. We specify provider usa",
+      "url": "https://arxiv.org/abs/2612.39856",
+      "source": "export.arxiv.org",
+      "tags": []
+    },
+    {
+      "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
+      "summary": "arXiv:2612.39857v1 Announce Type: new \nAbstract: Prevailing dense retrievers for multimodal knowledge graphs apply fixed additive fusion to isolated triplets, ignoring two graph-specific signals: the candidate's relation, which dictates evidence modality, and its local topology, which disambiguates",
+      "url": "https://arxiv.org/abs/2612.39857",
+      "source": "export.arxiv.org",
+      "tags": []
+    }
+  ],
+  "china": []
+}
