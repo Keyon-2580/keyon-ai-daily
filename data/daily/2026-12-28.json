@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-28",
+  "insight": {
+    "author": "auto",
+    "html": "<p>2026-12-28 · RSS 自动聚合稿。等待 Claude 后续生成洞见。</p>"
+  },
+  "hot": [
+    {
+      "title": "Run Meta's Muse Glimmer 1.5 locally: 30B agent model",
+      "summary": "Article URL: https://softwarebazar.online/blog/run-muse-glimmer-locally/\nComments URL: https://news.ycombinator.com/item?id=51082318\nPoints: 1\n# Comments: 0",
+      "url": "https://softwarebazar.online/blog/run-muse-glimmer-locally/",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Show HN: AnkaCloud – Self-hosted coding agent with memory across sandboxes",
+      "summary": "Article URL: https://ankacloud.moelove.info/\nComments URL: https://news.ycombinator.com/item?id=51081904\nPoints: 2\n# Comments: 0",
+      "url": "https://ankacloud.moelove.info/",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Put an AI agent to work in your systems",
+      "summary": "Article URL: https://www.qaalia.com/\nComments URL: https://news.ycombinator.com/item?id=51081782\nPoints: 1\n# Comments: 0",
+      "url": "https://www.qaalia.com/",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Show HN: Sloppy vibez: iOS local model and agent in iSH sandbox",
+      "summary": "Happy vibez! Or not, if this aint your thing :)tl:dr; an iOS/iPadOS app that lets you run a small MLX model on device, with a harness to iSH Alpine Linux shell sandbox, also running on the device.TestFlight: https://testflight.apple.com/join/YeaVAtQSI've been vibing some macOS apps for my personal",
+      "url": "https://github.com/alex0com/AgentiSH",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    }
+  ],
+  "keyon": [
+    {
+      "topic": "Agent 自进化",
+      "color": "emerald",
+      "items": []
+    },
+    {
+      "topic": "A2A 协议",
+      "color": "violet",
+      "items": []
+    },
+    {
+      "topic": "Agentic 架构",
+      "color": "amber",
+      "items": []
+    },
+    {
+      "topic": "Harness 工程",
+      "color": "rose",
+      "items": [
+        {
+          "title": "Show HN: Sloppy vibez: iOS local model and agent in iSH sandbox",
+          "comment": "（自动归类，待人工 review）",
+          "source": "hnrss.org",
+          "url": "https://github.com/alex0com/AgentiSH"
+        }
+      ]
+    }
+  ],
+  "oss": [
+    {
+      "title": "Run Meta's Muse Glimmer 1.5 locally: 30B agent model",
+      "summary": "Article URL: https://softwarebazar.online/blog/run-muse-glimmer-locally/\nComments URL: https://news.ycombinator.com/item?id=51082318\nPoints: 1\n# Comments: 0",
+      "url": "https://softwarebazar.online/blog/run-muse-glimmer-locally/",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Show HN: AnkaCloud – Self-hosted coding agent with memory across sandboxes",
+      "summary": "Article URL: https://ankacloud.moelove.info/\nComments URL: https://news.ycombinator.com/item?id=51081904\nPoints: 2\n# Comments: 0",
+      "url": "https://ankacloud.moelove.info/",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Put an AI agent to work in your systems",
+      "summary": "Article URL: https://www.qaalia.com/\nComments URL: https://news.ycombinator.com/item?id=51081782\nPoints: 1\n# Comments: 0",
+      "url": "https://www.qaalia.com/",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Show HN: Sloppy vibez: iOS local model and agent in iSH sandbox",
+      "summary": "Happy vibez! Or not, if this aint your thing :)tl:dr; an iOS/iPadOS app that lets you run a small MLX model on device, with a harness to iSH Alpine Linux shell sandbox, also running on the device.TestFlight: https://testflight.apple.com/join/YeaVAtQSI've been vibing some macOS apps for my personal",
+      "url": "https://github.com/alex0com/AgentiSH",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Ask HN: What does your local LLM setup look like?",
+      "summary": "Comments URL: https://news.ycombinator.com/item?id=51081027\nPoints: 9\n# Comments: 4",
+      "url": "https://news.ycombinator.com/item?id=51081027",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "VeXov – Zero-login chip-to-130kW-rack, photonics, and local LLM sizer",
+      "summary": "Article URL: https://www.vexov.app/\nComments URL: https://news.ycombinator.com/item?id=51080737\nPoints: 2\n# Comments: 0",
+      "url": "https://www.vexov.app/",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "BurnGuard – a local circuit breaker for runaway AI coding agent spend",
+      "summary": "Article URL: https://burnguard.app.workbuddy.host/?sharecode=CNLQQWJQRL\nComments URL: https://news.ycombinator.com/item?id=51080138\nPoints: 3\n# Comments: 0",
+      "url": "https://burnguard.app.workbuddy.host/?sharecode=CNLQQWJQRL",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "42c every agent gets a desk",
+      "summary": "Article URL: https://chad.so/blog/42c-every-agent-gets-a-desk-2026.12.28\nComments URL: https://news.ycombinator.com/item?id=51080123\nPoints: 3\n# Comments: 2",
+      "url": "https://chad.so/blog/42c-every-agent-gets-a-desk-2026.12.28",
+      "source": "hnrss.org",
+      "tags": []
+    }
+  ],
+  "voices": [],
+  "industry": [
+    {
+      "title": "Time for Anthropic to Build the Tower",
+      "summary": "Article URL: https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/\nComments URL: https://news.ycombinator.com/item?id=51081568\nPoints: 23\n# Comments: 7",
+      "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657\nComments URL: https://news.ycombinator.com/item?id=51080837\nPoints: 1035\n# Comments: 296",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "summary": "Article URL: https://twitter.com/nicodalporto/status/2137242152950452287\nComments URL: https://news.ycombinator.com/item?id=51079241\nPoints: 284\n# Comments: 251",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "source": "hnrss.org",
+      "tags": []
+    }
+  ],
+  "research": [],
+  "china": []
+}
