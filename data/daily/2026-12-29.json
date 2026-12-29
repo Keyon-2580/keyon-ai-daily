@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-29",
+  "insight": {
+    "author": "auto",
+    "html": "<p>2026-12-29 · RSS 自动聚合稿。等待 Claude 后续生成洞见。</p>"
+  },
+  "hot": [
+    {
+      "title": "Show HN: Relay - Route each AI agent task to the right model",
+      "summary": "Article URL: https://trynavix.com/\nComments URL: https://news.ycombinator.com/item?id=51100203\nPoints: 1\n# Comments: 0",
+      "url": "https://trynavix.com/",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Show HN: Job-outreach: agent skill that checks if a remote job is open to you",
+      "summary": "Article URL: https://github.com/Sanoy24/job-outreach-skill\nComments URL: https://news.ycombinator.com/item?id=51099929\nPoints: 4\n# Comments: 1",
+      "url": "https://github.com/Sanoy24/job-outreach-skill",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Telemetry should be off, and your agent open source",
+      "summary": "Article URL: https://tausharp.com/blog/telemetry-off-by-default\nComments URL: https://news.ycombinator.com/item?id=51097783\nPoints: 2\n# Comments: 0",
+      "url": "https://tausharp.com/blog/telemetry-off-by-default",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Who Let the Dogs Out? Why Every AI Agent Needs Someone to Answer for It",
+      "summary": "Article URL: https://www.techdirt.com/2026/12/28/who-let-the-dogs-out-why-every-ai-agent-needs-someone-to-answer-for-it/\nComments URL: https://news.ycombinator.com/item?id=51097594\nPoints: 4\n# Comments: 0",
+      "url": "https://www.techdirt.com/2026/12/28/who-let-the-dogs-out-why-every-ai-agent-needs-someone-to-answer-for-it/",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    }
+  ],
+  "keyon": [
+    {
+      "topic": "Agent 自进化",
+      "color": "emerald",
+      "items": []
+    },
+    {
+      "topic": "A2A 协议",
+      "color": "violet",
+      "items": [
+        {
+          "title": "Latent Collaboration in Multi-Agent Systems",
+          "comment": "（自动归类，待人工 review）",
+          "source": "hnrss.org",
+          "url": "https://ICML.cc/virtual/2026/poster/61180"
+        }
+      ]
+    },
+    {
+      "topic": "Agentic 架构",
+      "color": "amber",
+      "items": []
+    },
+    {
+      "topic": "Harness 工程",
+      "color": "rose",
+      "items": []
+    }
+  ],
+  "oss": [
+    {
+      "title": "Show HN: Relay - Route each AI agent task to the right model",
+      "summary": "Article URL: https://trynavix.com/\nComments URL: https://news.ycombinator.com/item?id=51100203\nPoints: 1\n# Comments: 0",
+      "url": "https://trynavix.com/",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Show HN: Job-outreach: agent skill that checks if a remote job is open to you",
+      "summary": "Article URL: https://github.com/Sanoy24/job-outreach-skill\nComments URL: https://news.ycombinator.com/item?id=51099929\nPoints: 4\n# Comments: 1",
+      "url": "https://github.com/Sanoy24/job-outreach-skill",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Telemetry should be off, and your agent open source",
+      "summary": "Article URL: https://tausharp.com/blog/telemetry-off-by-default\nComments URL: https://news.ycombinator.com/item?id=51097783\nPoints: 2\n# Comments: 0",
+      "url": "https://tausharp.com/blog/telemetry-off-by-default",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "Who Let the Dogs Out? Why Every AI Agent Needs Someone to Answer for It",
+      "summary": "Article URL: https://www.techdirt.com/2026/12/28/who-let-the-dogs-out-why-every-ai-agent-needs-someone-to-answer-for-it/\nComments URL: https://news.ycombinator.com/item?id=51097594\nPoints: 4\n# Comments: 0",
+      "url": "https://www.techdirt.com/2026/12/28/who-let-the-dogs-out-why-every-ai-agent-needs-someone-to-answer-for-it/",
+      "source": "hnrss.org",
+      "tags": [],
+      "score": 7,
+      "badges": []
+    },
+    {
+      "title": "The Accidental Fedora Packager: How One SSH Agent Turned into Twenty Packages",
+      "summary": "Article URL: https://hofstede.it/the-accidental-fedora-packager-how-one-ssh-agent-turned-into-twenty-packages/\nComments URL: https://news.ycombinator.com/item?id=51097277\nPoints: 3\n# Comments: 0",
+      "url": "https://hofstede.it/the-accidental-fedora-packager-how-one-ssh-agent-turned-into-twenty-packages/",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "Show HN:Projects First Agent Skills–Cryptographic HITL Gates for AI Agents",
+      "summary": "Article URL: https://github.com/ekanatha-urivakili/projects-first-agent-skills/blob/main/docs/demo-profiles-terminal.mp4\nComments URL: https://news.ycombinator.com/item?id=51096889\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/ekanatha-urivakili/projects-first-agent-skills/blob/main/docs/demo-profiles-terminal.mp4",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "Latent Collaboration in Multi-Agent Systems",
+      "summary": "Article URL: https://ICML.cc/virtual/2026/poster/61180\nComments URL: https://news.ycombinator.com/item?id=51096076\nPoints: 1\n# Comments: 0",
+      "url": "https://ICML.cc/virtual/2026/poster/61180",
+      "source": "hnrss.org",
+      "tags": []
+    },
+    {
+      "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+      "summary": "Article URL: https://delicatenorman.github.io/SMAT/\nComments URL: https://news.ycombinator.com/item?id=51095506\nPoints: 1\n# Comments: 0",
+      "url": "https://delicatenorman.github.io/SMAT/",
+      "source": "hnrss.org",
+      "tags": []
+    }
+  ],
+  "voices": [],
+  "industry": [],
+  "research": [],
+  "china": []
+}
